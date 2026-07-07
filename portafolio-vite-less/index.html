@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portafolio</title>
+  <link rel="stylesheet" href="/src/style.less" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="navbar__brand">MiNombre</a>
+      <nav class="navbar__links">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container">
+        <h1 class="hero__title">Hola, soy <span class="hero__highlight">Tu Nombre</span></h1>
+        <p class="hero__subtitle">Desarrollador/a de software</p>
+        <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section">
+      <div class="container">
+        <h2 class="section__title">Sobre mí</h2>
+        <p class="section__text">
+          Estudiante de desarrollo de software, con interés en aplicaciones web,
+          buenas prácticas de arquitectura y despliegue continuo.
+        </p>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Proyectos</h2>
+        <div class="grid">
+          <article class="card">
+            <h3 class="card__title">SG-BAMS</h3>
+            <p class="card__text">Sistema de gestión de baterías y vehículos en C#.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Proyecto 2</h3>
+            <p class="card__text">Descripción breve del proyecto.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Proyecto 3</h3>
+            <p class="card__text">Descripción breve del proyecto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="container">
+        <h2 class="section__title">Contacto</h2>
+        <a class="btn btn--secondary" href="mailto:tucorreo@ejemplo.com">Escríbeme</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Tu Nombre. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
